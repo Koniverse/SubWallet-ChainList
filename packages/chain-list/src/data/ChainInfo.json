@@ -4531,10 +4531,10 @@
     "slug": "kabocha",
     "name": "Kabocha",
     "isTestnet": false,
-    "chainStatus": "INACTIVE",
+    "chainStatus": "ACTIVE",
     "icon": "/assets/chains/kabocha.png",
     "providers": {
-      "Kabocha": "wss://kabocha.jelliedowl.net"
+      "Birdbrain": "wss://kabocha-rpc.birdbrain.wtf"
     },
     "evmInfo": null,
     "substrateInfo": {
