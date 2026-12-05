@@ -20993,5 +20993,21 @@
     "multiChainAsset": null,
     "hasValue": false,
     "icon": "/assets/chain-assets/flow_evm_testnet-native-flow.png"
+  },
+  "polkadotHub_evm-ERC20-KLX-0xd9879d6eeC1b6aA7a553D00907B43bEd921dC6b3": {
+    "originChain": "polkadotHub_evm",
+    "slug": "polkadotHub_evm-ERC20-KLX-0xd9879d6eeC1b6aA7a553D00907B43bEd921dC6b3",
+    "name": "Kylix",
+    "symbol": "KLX",
+    "decimals": 18,
+    "priceId": null,
+    "minAmount": "0",
+    "assetType": "ERC20",
+    "metadata": {
+      "contractAddress": "0xd9879d6eeC1b6aA7a553D00907B43bEd921dC6b3"
+    },
+    "multiChainAsset": null,
+    "hasValue": true,
+    "icon": "/assets/chain-assets/polkadothub_evm-erc20-klx-0xd9879d6eec1b6aa7a553d00907b43bed921dc6b3.png"
   }
 }
