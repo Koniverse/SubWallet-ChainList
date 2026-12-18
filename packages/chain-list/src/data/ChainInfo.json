@@ -6870,7 +6870,8 @@
     "icon": "/assets/chains/bittensor.png",
     "providers": {
       "Opentensor": "wss://entrypoint-finney.opentensor.ai:443",
-      "Latent": "wss://lite.sub.latent.to:443"
+      "Latent": "wss://lite.sub.latent.to:443",
+      "TaoWarp": "wss://finney.taowarp.com"
     },
     "evmInfo": null,
     "substrateInfo": {
