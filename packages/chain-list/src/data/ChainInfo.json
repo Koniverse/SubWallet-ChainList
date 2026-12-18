@@ -13092,7 +13092,8 @@
     "chainStatus": "ACTIVE",
     "icon": "/assets/chains/subtensor_evm.png",
     "providers": {
-      "Opentensor": "https://lite.chain.opentensor.ai/"
+      "Opentensor": "https://lite.chain.opentensor.ai/",
+      "TaoWarp": "https://finney.taowarp.com"
     },
     "evmInfo": {
       "evmChainId": 964,
