@@ -6870,7 +6870,8 @@
     "icon": "/assets/chains/bittensor.png",
     "providers": {
       "Opentensor": "wss://entrypoint-finney.opentensor.ai:443",
-      "Latent": "wss://lite.sub.latent.to:443"
+      "Latent": "wss://lite.sub.latent.to:443",
+      "TaoWarp": "wss://finney.taowarp.com"
     },
     "evmInfo": null,
     "substrateInfo": {
@@ -13091,7 +13092,8 @@
     "chainStatus": "ACTIVE",
     "icon": "/assets/chains/subtensor_evm.png",
     "providers": {
-      "Opentensor": "https://lite.chain.opentensor.ai/"
+      "Opentensor": "https://lite.chain.opentensor.ai/",
+      "TaoWarp": "https://finney.taowarp.com"
     },
     "evmInfo": {
       "evmChainId": 964,
