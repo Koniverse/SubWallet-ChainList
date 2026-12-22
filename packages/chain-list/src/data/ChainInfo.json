@@ -14,7 +14,6 @@
       "Gatotech": "wss://polkadot.gatotech.network",
       "Dwellir": "wss://polkadot-rpc.n.dwellir.com",
       "RockX": "wss://rockx-dot.w3node.com/polka-public-dot/ws",
-      "interweb": "wss://rpc.interweb-it.com/polkadot",
       "Spectrum": "wss://spectrum-03.simplystaking.xyz/cG9sa2Fkb3QtMDMtOTFkMmYwZGYtcG9sa2Fkb3Q/LjwBJpV3dIKyWQ/polkadot/mainnet/"
     },
     "evmInfo": null,
@@ -9004,8 +9003,7 @@
     "providers": {
       "Dwellir": "wss://paseo-rpc.n.dwellir.com",
       "Stakeworld": "wss://rpc-paseo.stakeworld.io",
-      "Turboflakes": "wss://paseo-v2.rpc.turboflakes.io",
-      "interweb": "wss://rpc.interweb-it.com/paseo"
+      "Turboflakes": "wss://paseo-v2.rpc.turboflakes.io"
     },
     "evmInfo": null,
     "substrateInfo": {
